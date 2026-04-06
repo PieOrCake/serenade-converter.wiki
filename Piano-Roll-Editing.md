@@ -5,8 +5,9 @@ The piano roll is the main editing area where you interact with notes visually. 
 ## Navigation
 
 - **Scroll vertically** — mouse wheel
-- **Scroll horizontally** — Shift + mouse wheel, or drag the horizontal scrollbar
+- **Scroll horizontally** — Shift + mouse wheel
 - **Zoom in/out** — Ctrl + mouse wheel, or Ctrl+= / Ctrl+-
+- **Home** / **End** — scroll to the start or end of the song
 - The **minimap** at the bottom shows an overview of all notes; click to jump to a position
 
 ## Selecting Notes
@@ -15,6 +16,7 @@ The piano roll is the main editing area where you interact with notes visually. 
 - **Ctrl+Click** to add/remove a note from the selection
 - **Click empty space** and drag to box-select multiple notes
 - **Ctrl+A** to select all visible notes
+- **Escape** to deselect all notes and clear any range selection
 - Selected notes are highlighted with a bright outline
 
 ## Moving Notes
@@ -35,10 +37,15 @@ The piano roll is the main editing area where you interact with notes visually. 
 - **Click and drag** horizontally to set the note's duration while drawing
 - Click **⬚ Select** or press Ctrl+D again to return to select mode
 
+## Context Menu
+
+- **Right-click** a note to open the context menu with options like delete, octave shift, etc.
+- If no notes are currently selected, right-clicking a note **automatically selects it** first, so the context menu operates on the clicked note
+
 ## Deleting Notes
 
 - Select notes and press **Del** to delete them
-- Or right-click a note to delete it
+- Or right-click a note and choose Delete
 
 ## Copy & Paste
 
